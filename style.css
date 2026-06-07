@@ -1,0 +1,143 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:focus {
+    box-shadow: 0 0 0 2px #3d32e0;
+    transition: 0.4s;
+}
+
+button {
+    cursor: pointer;
+}
+
+body, input, button {
+    color: #111111;
+}
+
+a {
+    text-decoration: none;
+    
+}
+
+body {
+    background: #0457d3cc;
+    display: flex;
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+}
+
+.container-1 {
+    max-width: 400px;
+    width: 90%;
+
+    background: #f5f5f5;
+    padding: 40px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+    box-shadow: 0 0 20px 6px #2a2424;
+}
+
+form {
+    margin: 30px 0;
+    width: 100%;
+}
+
+.input-container + .input-container {
+    margin-top: 36px;
+}
+
+.input-container {
+    position: relative;
+}
+
+.input-container input {
+    width: 100%;
+    height: 40px;
+    padding: 6px;
+    background: transparent;
+    border: none;
+    outline: none;
+    border-bottom: 2px solid #575b80;
+}
+
+.input-container label {
+    position: absolute;
+    left: 0px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: text;
+    transition: 0.4s;
+}
+
+.input-container input:focus ~ label, 
+.input-container input:not(:placeholder-shown) ~ label {
+top: -10px;
+color: #3d32e0;
+}
+
+button[type="submit"] {
+    margin-top: 24px;
+    width: 100%;
+    height: 48px;
+    border: none;
+    border-radius: 8px;
+    background: #280ad1;
+    font-weight: bold;
+    font-size: 16px;
+    transition: 0.2s;
+    color: #ffff;
+}
+
+button[type="submit"]:hover {
+    filter: brightness(0.9);
+}
+
+.link {
+    color: #666666;
+}
+
+.link:hover {
+    color: #280ad1;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+hr {
+    width: 100%;
+    margin: 32px 0;
+    border: none;
+    border-top: 1px solid #cccccc;
+}
+
+.container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.container button {
+    background: #e1e1e6;
+    font-weight: bold;
+    font-size: 16px;
+    height: 48px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    border-radius: 8px;
+    border: none;
+    transition: 0.2s;
+}
+
+.container button:hover {
+    background: #5963eca1;
+}
+
